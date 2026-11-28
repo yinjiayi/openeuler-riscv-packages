@@ -19,7 +19,17 @@
     "snapshot_id": "discovery-20260808T165000Z-9a89920c269462cd"
   },
   "files": {
-    "patches": [{"file":"patches/0001-catch2-v3-tests.patch","sha256":"21190919c231b598fc7c0709f897e8be13324209c58c9211f37f6091bb684a8f","purpose":"Use the existing target Catch2 v3 test header and main provider, preserving every original test body/assertion and all default tests.","source":"Original downstream packaging patch based on the official Catch2 v2-to-v3 migration guidance; no upstream patch copied.","license":"MIT","upstream_status":"not-submitted","remove_when":"Upstream tests support Catch2 v3 without the include/main-provider compatibility change."}],
+    "patches": [
+      {
+        "file": "patches/0001-catch2-v3-tests.patch",
+        "license": "MIT",
+        "purpose": "Use the existing target Catch2 v3 test header and main provider, preserving every original test body/assertion and all default tests.",
+        "remove_when": "Upstream tests support Catch2 v3 without the include/main-provider compatibility change.",
+        "sha256": "21190919c231b598fc7c0709f897e8be13324209c58c9211f37f6091bb684a8f",
+        "source": "Original downstream packaging patch based on the official Catch2 v2-to-v3 migration guidance; no upstream patch copied.",
+        "upstream_status": "not-submitted"
+      }
+    ],
     "smoke_test": "tests/smoke.sh",
     "sources": "sources.yaml",
     "spec": "libnpy.spec"
@@ -47,7 +57,7 @@
   },
   "updates": {
     "enabled": true,
-    "last_checked_at": null,
+    "last_checked_at": "2026-11-28T23:38:31Z",
     "last_successful_check_at": null,
     "release_provider": "official-github-tags"
   },
@@ -61,8 +71,8 @@
     "source_url_template": "https://codeload.github.com/llohse/libnpy/tar.gz/v{version}"
   },
   "version": {
-    "current": "1.0.1",
-    "latest_detected": "1.0.1",
+    "current": "1.1.0",
+    "latest_detected": "1.1.0",
     "release": "1"
   }
 }

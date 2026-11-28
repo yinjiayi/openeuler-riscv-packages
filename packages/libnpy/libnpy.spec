@@ -1,11 +1,11 @@
 # SPDX-License-Identifier: Apache-2.0
 Name:           libnpy
-Version:        1.0.1
+Version:        1.1.0
 Release:        1%{?dist}
 Summary:        Header-only C++14 library for NumPy array files
 License:        MIT
 URL:            https://github.com/llohse/libnpy
-Source0:        libnpy-1.0.1.tar.gz
+Source0:        v1.1.0
 Patch0:         0001-catch2-v3-tests.patch
 BuildArch:      noarch
 BuildRequires:  gcc-c++
