@@ -1,11 +1,11 @@
 # SPDX-License-Identifier: Apache-2.0
 Name:           udp2raw
-Version:        20230206.0
-Release:        2%{?dist}
+Version:        20261129.0
+Release:        1%{?dist}
 Summary:        A tunnel that turns UDP traffic into encrypted UDP/FakeTCP/ICMP traffic using raw sockets
 License:        MIT
 URL:            https://github.com/wangyu-/udp2raw
-Source0:        udp2raw-20230206.0.tar.gz
+Source0:        20261129.0.tar.gz
 BuildRequires:  gcc-c++
 BuildRequires:  make
 
