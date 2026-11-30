@@ -1,11 +1,11 @@
 # SPDX-License-Identifier: Apache-2.0
 Name:           which
-Version:        2.25
+Version:        2.26
 Release:        1%{?dist}
 Summary:        Display the full path of commands
 License:        GPL-3.0-or-later
 URL:            https://savannah.gnu.org/projects/which/
-Source0:        which-%{version}.tar.gz
+Source0:        which-2.26.tar.gz
 
 BuildRequires:  gcc
 BuildRequires:  gcc-c++
