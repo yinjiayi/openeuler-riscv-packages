@@ -1,11 +1,11 @@
 # SPDX-License-Identifier: Apache-2.0
 Name:           libdeflate
-Version:        1.26
+Version:        1.27
 Release:        1%{?dist}
 Summary:        Optimized DEFLATE compression and decompression library
 License:        MIT
 URL:            https://github.com/ebiggers/libdeflate
-Source0:        libdeflate-1.26.tar.gz
+Source0:        libdeflate-1.27.tar.gz
 
 BuildRequires:  cmake
 BuildRequires:  gcc
