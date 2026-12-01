@@ -1,11 +1,11 @@
 # SPDX-License-Identifier: Apache-2.0
 Name:           gsl
-Version:        2.8
+Version:        2.9
 Release:        1%{?dist}
 Summary:        GNU Scientific Library for numerical analysis
 License:        GPL-3.0-or-later
 URL:            https://www.gnu.org/software/gsl/
-Source0:        gsl-%{version}.tar.gz
+Source0:        gsl-2.9.tar.gz
 
 BuildRequires:  gcc
 BuildRequires:  make
