@@ -65,7 +65,9 @@
     "spec": "gsl.spec"
   },
   "maintenance": {
-    "maintainers": ["yinjiayi"],
+    "maintainers": [
+      "yinjiayi"
+    ],
     "notes": "Committed immutable snapshot discovery-20260808T165000Z-9a89920c269462cd exactly replays each raw GSL lineage tuple at 2026-08-08T16:50:00Z. Its AUR mingw-w64-gsl row is non-native cross-target metadata and is never a source. Official GNU GSL 2.8 stable bytes were reviewed separately and independently SHA-256 pinned. No AUR recipe or distribution spec was executed. Fedora's riscv64 -ffp-contract=off setting is retained, but patches that relax numerical test tolerances are not imported; the complete unmodified upstream suite remains enabled.",
     "status": "active"
   },
@@ -85,7 +87,7 @@
   },
   "updates": {
     "enabled": true,
-    "last_checked_at": null,
+    "last_checked_at": "2026-12-01T09:05:26Z",
     "last_successful_check_at": null,
     "release_provider": "gnu-ftp-index"
   },
@@ -98,5 +100,9 @@
     "source_repository": "https://git.savannah.gnu.org/git/gsl.git",
     "source_url_template": "https://ftp.gnu.org/gnu/gsl/gsl-{version}.tar.gz"
   },
-  "version": {"current": "2.8", "latest_detected": "2.8", "release": "1"}
+  "version": {
+    "current": "2.9",
+    "latest_detected": "2.9",
+    "release": "1"
+  }
 }
