@@ -1,11 +1,11 @@
 # SPDX-License-Identifier: Apache-2.0
 Name:           libgpg-error
-Version:        1.61
+Version:        1.62
 Release:        1%{?dist}
 Summary:        Common error code library for GnuPG components
 License:        LGPL-2.1-or-later AND (BSD-3-Clause OR LGPL-2.1-or-later) AND FSFULLR AND GPL-2.0-or-later
 URL:            https://www.gnupg.org/related_software/libgpg-error/
-Source0:        libgpg-error-%{version}.tar.bz2
+Source0:        libgpg-error-1.62.tar.bz2
 
 BuildRequires:  gcc
 BuildRequires:  gawk
