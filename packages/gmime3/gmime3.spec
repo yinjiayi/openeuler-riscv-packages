@@ -1,11 +1,11 @@
 # SPDX-License-Identifier: Apache-2.0
 Name:           gmime3
-Version:        3.2.15
-Release:        3%{?dist}
+Version:        3.2.16
+Release:        1%{?dist}
 Summary:        A C/C++ MIME creation and parser library with support for S/MIME, PGP, and Unix mbox spools
 License:        LGPL-2.1-or-later
 URL:            https://github.com/jstedfast/gmime
-Source0:        gmime-%{version}.tar.xz
+Source0:        gmime-3.2.16.tar.xz
 BuildRequires:  gcc
 BuildRequires:  glib2-devel >= 2.68
 BuildRequires:  gpgme-devel >= 1.6.0
