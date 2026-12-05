@@ -1,11 +1,11 @@
 # SPDX-License-Identifier: Apache-2.0
 Name:           swaylock-plugin
-Version:        1.8.7
+Version:        1.8.8
 Release:        1%{?dist}
 Summary:        A fork of the swaylock screen locker for Wayland supporting custom wallpaper drawing programs
 License:        MIT
 URL:            https://github.com/mstoeckl/swaylock-plugin
-Source0:        swaylock-plugin-1.8.7.tar.gz
+Source0:        v1.8.8.tar.gz
 BuildRequires:  gcc
 BuildRequires:  make
 BuildRequires:  meson
