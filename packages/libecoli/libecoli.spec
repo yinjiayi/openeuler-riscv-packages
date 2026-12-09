@@ -1,11 +1,11 @@
 # SPDX-License-Identifier: Apache-2.0
 Name:           libecoli
-Version:        0.11.8
+Version:        0.11.9
 Release:        1%{?dist}
 Summary:        Extensible command line parsing library
 License:        BSD-3-Clause AND LicenseRef-Public-Domain
 URL:            https://github.com/rjarry/libecoli
-Source0:        libecoli-0.11.8.tar.gz
+Source0:        v0.11.9
 BuildRequires:  gcc
 BuildRequires:  make
 BuildRequires:  meson
