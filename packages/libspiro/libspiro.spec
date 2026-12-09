@@ -1,11 +1,11 @@
 # SPDX-License-Identifier: Apache-2.0
 Name:           libspiro
-Version:        20240903
+Version:        20261208
 Release:        1%{?dist}
 Summary:        Library for drawing smooth curves from spiro control points
 License:        GPL-3.0-or-later
 URL:            https://github.com/fontforge/libspiro
-Source0:        libspiro-20240903.tar.gz
+Source0:        20261208.tar.gz
 BuildRequires:  autoconf
 BuildRequires:  automake
 BuildRequires:  gcc
