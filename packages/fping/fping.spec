@@ -1,11 +1,11 @@
 # SPDX-License-Identifier: Apache-2.0
 Name: fping
-Version: 5.5
-Release: 1%{?dist}
+Version:        5.6
+Release:        1%{?dist}
 Summary: Send ICMP echo probes to network hosts in parallel
 License: HPND-sell-variant
 URL: https://fping.org/
-Source0: fping-%{version}.tar.gz
+Source0:        fping-5.6.tar.gz
 BuildRequires: gcc
 BuildRequires: make
 

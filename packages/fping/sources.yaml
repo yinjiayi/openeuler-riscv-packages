@@ -1,1 +1,21 @@
-{"package_id":"fping","schema_version":1,"sources":[{"digests":{"sha256":"15c4e32b6c55ff105bafe03e8c91c7ca1b2eda31bf9a7127326bb87887ee18fe"},"filename":"fping-5.5.tar.gz","id":"source0","kind":"upstream-release","redistribution":{"allowed":true,"reason":"HPND-sell-variant source from official immutable release."},"signature":null,"url":"https://github.com/schweikert/fping/releases/download/v5.5/fping-5.5.tar.gz","version":"5.5"}]}
+{
+  "package_id": "fping",
+  "schema_version": 1,
+  "sources": [
+    {
+      "digests": {
+        "sha256": "fb5a15e1ad5ce8f287383d985ba18818c83d2460c7a5df4f65b2362300035d93"
+      },
+      "filename": "fping-5.6.tar.gz",
+      "id": "source0",
+      "kind": "upstream-release",
+      "redistribution": {
+        "allowed": true,
+        "reason": "HPND-sell-variant source from official immutable release."
+      },
+      "signature": null,
+      "url": "https://github.com/schweikert/fping/releases/download/v5.6/fping-5.6.tar.gz",
+      "version": "5.6"
+    }
+  ]
+}
