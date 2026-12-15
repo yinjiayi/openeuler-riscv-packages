@@ -1,11 +1,11 @@
 # SPDX-License-Identifier: Apache-2.0
 Name:           rhash
-Version:        1.4.6
+Version:        1.4.7
 Release:        1%{?dist}
 Summary:        Utility and library for computing hash sums
 License:        0BSD
 URL:            https://github.com/rhash/RHash
-Source0:        rhash-%{version}.tar.gz
+Source0:        v1.4.7.tar.gz
 
 BuildRequires:  gcc
 BuildRequires:  make
