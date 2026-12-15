@@ -57,7 +57,9 @@
     "spec": "rhash.spec"
   },
   "maintenance": {
-    "maintainers": ["yinjiayi"],
+    "maintainers": [
+      "yinjiayi"
+    ],
     "notes": "Official RHash 1.4.6 stable tag archive is SHA-256 pinned. Arch stable, openSUSE Tumbleweed, and Ubuntu GA corroborate 1.4.6; Fedora 44 and Debian stable provide 1.4.5 baselines. The AUR result was rhash-git, a VCS pre-release lineage, so it was not used as stable-version corroboration. AUR was queried through RPC only; no AUR recipe or distribution spec was executed.",
     "status": "active"
   },
@@ -77,7 +79,7 @@
   },
   "updates": {
     "enabled": true,
-    "last_checked_at": null,
+    "last_checked_at": "2026-12-15T13:54:03Z",
     "last_successful_check_at": null,
     "release_provider": "official-github-releases"
   },
@@ -90,5 +92,9 @@
     "source_repository": "https://github.com/rhash/RHash",
     "source_url_template": "https://github.com/rhash/RHash/archive/refs/tags/v{version}.tar.gz"
   },
-  "version": {"current": "1.4.6", "latest_detected": "1.4.6", "release": "1"}
+  "version": {
+    "current": "1.4.7",
+    "latest_detected": "1.4.7",
+    "release": "1"
+  }
 }
