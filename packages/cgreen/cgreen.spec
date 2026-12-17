@@ -1,12 +1,12 @@
 # SPDX-License-Identifier: ISC AND BSD-3-Clause AND LicenseRef-Chemeris-2006 AND LicenseRef-Public-Domain
 %global upstream_commit feeb85ed48d163f6b7b0011a6d8e6043951541e4
 Name:           cgreen
-Version:        1.7.0
-Release:        1
+Version:        1.7.2
+Release:        1%{?dist}
 Summary:        C and C++ unit testing and mocking framework
 License:        ISC AND BSD-3-Clause AND LicenseRef-Chemeris-2006 AND LicenseRef-Public-Domain
 URL:            https://cgreen-devs.github.io/
-Source0:        https://codeload.github.com/cgreen-devs/cgreen/tar.gz/%{upstream_commit}#/cgreen-%{version}.tar.gz
+Source0:        1.7.2
 BuildRequires:  gcc
 BuildRequires:  gcc-c++
 BuildRequires:  cmake >= 3.13
