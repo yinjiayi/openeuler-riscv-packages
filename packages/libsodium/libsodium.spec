@@ -1,11 +1,11 @@
 # SPDX-License-Identifier: Apache-2.0
 Name:           libsodium
-Version:        1.0.22
+Version:        1.0.23
 Release:        1%{?dist}
 Summary:        Modern and easy-to-use cryptographic library
 License:        ISC
 URL:            https://libsodium.org/
-Source0:        libsodium-%{version}.tar.gz
+Source0:        libsodium-1.0.23.tar.gz
 
 BuildRequires:  gcc
 BuildRequires:  make
