@@ -1,11 +1,11 @@
 # SPDX-License-Identifier: MIT
 Name:           liblcf
-Version:        0.8.1
+Version:        0.8.2
 Release:        1%{?dist}
 Summary:        Library for RPG Maker 2000 and 2003 game data
 License:        MIT AND BSD-3-Clause AND BSL-1.0
 URL:            https://easyrpg.org/
-Source0:        https://codeload.github.com/EasyRPG/liblcf/tar.gz/92c4450a1bc1acb58bd02bbb99b57e5036919cdf#/liblcf-0.8.1.tar.gz
+Source0:        0.8.2
 Source1:        https://raw.githubusercontent.com/boostorg/boost/ab7968a0bbcf574a7859240d1d8443f58ed6f6cf/LICENSE_1_0.txt#/BSL-1.0.txt
 Source2:        https://raw.githubusercontent.com/doctest/doctest/ae7a13539fb71f270b87eb2e874fbac80bc8dda2/LICENSE.txt#/doctest-MIT.txt
 Patch0:         patches/0001-defer-staged-mime-cache.patch
