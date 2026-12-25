@@ -1,12 +1,12 @@
 # SPDX-License-Identifier: Apache-2.0
 %global debug_package %{nil}
 Name:           libatomic-queue
-Version:        1.9.4
+Version:        1.9.5
 Release:        1%{?dist}
 Summary:        Header-only C++14 concurrent queues
 License:        MIT
 URL:            https://github.com/max0x7ba/atomic_queue
-Source0:        atomic_queue-1.9.4.tar.gz
+Source0:        v1.9.5
 BuildArch:      noarch
 Requires:       pkgconf
 BuildRequires:  gcc-c++
