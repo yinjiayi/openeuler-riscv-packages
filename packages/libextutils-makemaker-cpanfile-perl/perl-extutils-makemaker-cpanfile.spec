@@ -1,11 +1,11 @@
 # SPDX-License-Identifier: Apache-2.0
 Name:           perl-extutils-makemaker-cpanfile
-Version:        0.11
+Version:        0.12
 Release:        1%{?dist}
 Summary:        Use cpanfile to list dependencies for Perl distributions
 License:        GPL-1.0-or-later OR Artistic-1.0-Perl
 URL:            https://metacpan.org/dist/ExtUtils-MakeMaker-CPANfile
-Source0:        ExtUtils-MakeMaker-CPANfile-0.11.tar.gz
+Source0:        ExtUtils-MakeMaker-CPANfile-0.12.tar.gz
 BuildArch:      noarch
 BuildRequires:  make
 BuildRequires:  perl
