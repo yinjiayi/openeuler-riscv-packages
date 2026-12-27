@@ -1,11 +1,11 @@
 # SPDX-License-Identifier: Apache-2.0
 Name:           unshield
-Version:        1.6.2
-Release:        3%{?dist}
+Version:        1.7.0
+Release:        1%{?dist}
 Summary:        Extracts CAB files from InstallShield installers
 License:        MIT
 URL:            https://github.com/twogood/unshield
-Source0:        unshield-1.6.2.tar.gz
+Source0:        1.7.0.tar.gz
 BuildRequires:  cmake
 BuildRequires:  gcc
 BuildRequires:  make
