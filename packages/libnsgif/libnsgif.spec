@@ -1,11 +1,11 @@
 # SPDX-License-Identifier: Apache-2.0
 Name:           libnsgif
-Version:        1.0.0
-Release:        1
+Version:        1.0.1
+Release:        1%{?dist}
 Summary:        NetSurf GIF image and animation decoding library
 License:        MIT AND ISC
 URL:            https://netsurf-browser.org/projects/libnsgif
-Source0:        https://download.netsurf-browser.org/libs/releases/libnsgif-%{version}-src.tar.gz
+Source0:        libnsgif-1.0.1-src.tar.gz
 Source1:        https://raw.githubusercontent.com/spdx/license-list-data/d46e94e2c78ceede1cfc63cfa0396472d2798d4c/text/ISC.txt
 BuildRequires:  gcc
 BuildRequires:  make
