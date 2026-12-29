@@ -1,11 +1,11 @@
 # SPDX-License-Identifier: Apache-2.0
 Name:           libatomic_ops
-Version:        7.10.0
+Version:        7.10.2
 Release:        1%{?dist}
 Summary:        Portable atomic memory operations library
 License:        GPL-2.0-or-later AND MIT
 URL:            https://github.com/ivmai/libatomic_ops
-Source0:        libatomic_ops-%{version}.tar.gz
+Source0:        libatomic_ops-7.10.2.tar.gz
 
 BuildRequires:  gcc
 BuildRequires:  make
