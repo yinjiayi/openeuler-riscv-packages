@@ -1,11 +1,11 @@
 # SPDX-License-Identifier: Apache-2.0
 Name:           serialdv
-Version:        1.1.5
-Release:        3%{?dist}
+Version:        1.2.1
+Release:        1%{?dist}
 Summary:        C++ interface to encode/decode audio with AMBE3000 based devices in packet mode
 License:        GPL-3.0-or-later
 URL:            https://github.com/f4exb/serialDV
-Source0:        serialdv-1.1.5.tar.gz
+Source0:        v1.2.1.tar.gz
 BuildRequires:  cmake
 BuildRequires:  gcc
 BuildRequires:  gcc-c++
