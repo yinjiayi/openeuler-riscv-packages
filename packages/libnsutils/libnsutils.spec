@@ -1,11 +1,11 @@
 # SPDX-License-Identifier: Apache-2.0
 Name:           libnsutils
-Version:        0.1.1
-Release:        1
+Version:        0.1.2
+Release:        1%{?dist}
 Summary:        Utility library for NetSurf applications
 License:        MIT
 URL:            https://source.netsurf-browser.org/libnsutils
-Source0:        https://download.netsurf-browser.org/libs/releases/libnsutils-%{version}-src.tar.gz
+Source0:        libnsutils-0.1.2-src.tar.gz
 BuildRequires:  gcc
 BuildRequires:  make
 BuildRequires:  binutils
