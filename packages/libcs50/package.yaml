@@ -22,12 +22,12 @@
     "patches": [
       {
         "file": "patches/0001-update-original-samples-to-required-format-argument.patch",
-        "sha256": "f4b1aa5357fb47b755eab080c5a117b60c77cb1c10d20d216cdfac57c2e8a235",
-        "purpose": "Keep both original samples compiling against the release's required format argument without changing library code or sample behavior; generic API compatibility, not RISC-V assembly.",
-        "source": "Original downstream two-call compatibility change against official cs50/libcs50 v11.0.4 commit 37709b01398c9d72a112b864f12c789a910c61fb; no external packaging execution.",
         "license": "GPL-3.0-only",
-        "upstream_status": "not-submitted",
-        "remove_when": "An official stable source release supplies the required format argument in both original sample programs."
+        "purpose": "Keep both original samples compiling against the release's required format argument without changing library code or sample behavior; generic API compatibility, not RISC-V assembly.",
+        "remove_when": "An official stable source release supplies the required format argument in both original sample programs.",
+        "sha256": "f4b1aa5357fb47b755eab080c5a117b60c77cb1c10d20d216cdfac57c2e8a235",
+        "source": "Original downstream two-call compatibility change against official cs50/libcs50 v11.0.4 commit 37709b01398c9d72a112b864f12c789a910c61fb; no external packaging execution.",
+        "upstream_status": "not-submitted"
       }
     ],
     "smoke_test": "tests/smoke.sh",
@@ -57,7 +57,7 @@
   },
   "updates": {
     "enabled": true,
-    "last_checked_at": null,
+    "last_checked_at": "2026-12-29T01:49:42Z",
     "last_successful_check_at": null,
     "release_provider": "official-github-tags"
   },
@@ -71,8 +71,8 @@
     "source_url_template": null
   },
   "version": {
-    "current": "11.0.4",
-    "latest_detected": "11.0.4",
+    "current": "11.0.5",
+    "latest_detected": "11.0.5",
     "release": "1"
   }
 }
