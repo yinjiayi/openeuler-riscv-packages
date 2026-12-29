@@ -1,11 +1,11 @@
 # SPDX-License-Identifier: Apache-2.0
 Name:           libwapcaplet
-Version:        0.4.3
-Release:        3
+Version:        0.4.4
+Release:        1%{?dist}
 Summary:        Reference-counted string internment library
 License:        MIT
 URL:            https://netsurf-browser.org/projects/libwapcaplet
-Source0:        https://download.netsurf-browser.org/libs/releases/libwapcaplet-%{version}-src.tar.gz
+Source0:        libwapcaplet-0.4.4-src.tar.gz
 Patch0:         0001-use-supported-check-assertions.patch
 BuildRequires:  gcc
 BuildRequires:  make
