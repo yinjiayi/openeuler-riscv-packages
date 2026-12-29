@@ -2,12 +2,12 @@
 # Only makefiles/scripts/data are installed; test executables stay disposable.
 %global debug_package %{nil}
 Name:           netsurf-buildsystem
-Version:        1.10
-Release:        1
+Version:        1.11
+Release:        1%{?dist}
 Summary:        Shared makefiles and test tools for NetSurf libraries
 License:        MIT AND NCSA AND LicenseRef-Sorttable-2007
 URL:            https://source.netsurf-browser.org/buildsystem
-Source0:        buildsystem-%{version}.tar.gz
+Source0:        buildsystem-1.11.tar.gz
 ExclusiveArch:  riscv64
 BuildRequires:  make gcc binutils perl pkgconfig tar gzip coreutils diffutils which
 Requires:       make gcc binutils perl pkgconfig tar gzip coreutils diffutils which
