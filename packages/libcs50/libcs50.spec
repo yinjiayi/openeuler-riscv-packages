@@ -1,11 +1,11 @@
 # SPDX-License-Identifier: Apache-2.0
 Name:           libcs50
-Version:        11.0.4
+Version:        11.0.5
 Release:        1%{?dist}
 Summary:        CS50 C library for checked line-oriented user input
 License:        BSD-3-Clause AND GPL-3.0-only
 URL:            https://github.com/cs50/libcs50
-Source0:        libcs50-11.0.4.tar.gz
+Source0:        v11.0.5
 Patch0:         0001-update-original-samples-to-required-format-argument.patch
 BuildRequires:  gcc
 BuildRequires:  make
