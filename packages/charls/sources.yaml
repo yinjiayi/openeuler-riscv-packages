@@ -1,21 +1,21 @@
 {
-  "schema_version": 1,
   "package_id": "charls",
+  "schema_version": 1,
   "sources": [
     {
+      "digests": {
+        "sha256": "0906f59fef01efadb1dcb6d0bcbca0a6a747e27674df6adb24190065f8b36b6a"
+      },
+      "filename": "2.4.7.tar.gz",
       "id": "source0",
       "kind": "upstream-release",
-      "url": "https://github.com/team-charls/charls/archive/refs/tags/2.4.4.tar.gz",
-      "filename": "charls-2.4.4.tar.gz",
-      "version": "2.4.4",
-      "digests": {
-        "sha256": "fbd712903d61306ad00d5fa5029a9882630c7311ca487f48d2d76000956e8ff9"
-      },
-      "signature": null,
       "redistribution": {
         "allowed": true,
         "reason": "Redistribution and modification are permitted by the upstream BSD-3-Clause license."
-      }
+      },
+      "signature": null,
+      "url": "https://github.com/team-charls/charls/archive/refs/tags/2.4.7.tar.gz",
+      "version": "2.4.7"
     }
   ]
 }
