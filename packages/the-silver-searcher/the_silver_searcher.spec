@@ -1,11 +1,11 @@
 # SPDX-License-Identifier: Apache-2.0
 Name:           the_silver_searcher
-Version:        2.2.0
-Release:        2%{?dist}
+Version:        3.0.0
+Release:        1%{?dist}
 Summary:        Fast recursive code-searching tool
 License:        Apache-2.0 AND BSD-1-Clause
 URL:            https://github.com/ggreer/the_silver_searcher
-Source0:        the_silver_searcher-%{version}.tar.gz
+Source0:        3.0.0.tar.gz
 Patch0:         0001-fix-multiple-global-symbol-definitions.patch
 
 BuildRequires:  autoconf
