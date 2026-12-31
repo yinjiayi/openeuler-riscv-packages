@@ -1,12 +1,12 @@
 # SPDX-License-Identifier: Apache-2.0
 Name:           mawk
 Epoch:          1
-Version:        1.3.4.20260302
+Version:        1.3.4-20261231
 Release:        1%{?dist}
 Summary:        Interpreter for the AWK programming language
 License:        GPL-2.0-only
 URL:            https://invisible-island.net/mawk/
-Source0:        mawk-1.3.4-20260302.tgz
+Source0:        mawk-1.3.4-20261231.tgz
 
 BuildRequires:  bash
 BuildRequires:  coreutils
