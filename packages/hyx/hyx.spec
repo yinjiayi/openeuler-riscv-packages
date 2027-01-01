@@ -1,11 +1,11 @@
 # SPDX-License-Identifier: Apache-2.0
 Name:           hyx
-Version:        2026.01.11
-Release:        1
+Version:        2027.01.01
+Release:        1%{?dist}
 Summary:        Minimalistic terminal hex editor
 License:        MIT
 URL:            https://yx7.cc/code
-Source0:        hyx-2026.01.11.tar.xz
+Source0:        hyx-2027.01.01.tar.xz
 Patch0:         patches/0001-bound-terminal-input-and-empty-file-info.patch
 Patch1:         patches/0002-ship-unchanged-offline-checks-in-source.patch
 BuildRequires:  gcc
