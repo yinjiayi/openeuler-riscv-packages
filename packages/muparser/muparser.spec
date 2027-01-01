@@ -1,12 +1,12 @@
 # SPDX-License-Identifier: Apache-2.0
 Name:           muparser
-Version:        2.3.5
+Version:        2.4.0
 Release:        1%{?dist}
 %global upstream_commit fbafd7f8774af2b53f4d2de07c57353fcfc09216
 Summary:        Fast mathematical expression parser library
 License:        BSD-2-Clause
 URL:            https://beltoforion.de/en/muparser/
-Source0:        muparser-%{version}.tar.gz
+Source0:        v2.4.0.tar.gz
 
 BuildRequires:  cmake
 BuildRequires:  gcc

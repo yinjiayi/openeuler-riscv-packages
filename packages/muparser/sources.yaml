@@ -1,16 +1,21 @@
 {
-  "schema_version": 1,
   "package_id": "muparser",
+  "schema_version": 1,
   "sources": [
     {
+      "digests": {
+        "sha256": "efe2cbb20e7beb9ecb6c236ebe99277d2afed751fbb49d8785856a8e02bb3e25"
+      },
+      "filename": "v2.4.0.tar.gz",
       "id": "source0",
       "kind": "upstream-release",
-      "url": "https://codeload.github.com/beltoforion/muparser/tar.gz/fbafd7f8774af2b53f4d2de07c57353fcfc09216",
-      "filename": "muparser-2.3.5.tar.gz",
-      "version": "2.3.5",
-      "digests": {"sha256": "acb94ea8f4d947e18e39859b8d1db766e84f1b2bbbfc72a977e666f9934c6625"},
+      "redistribution": {
+        "allowed": true,
+        "reason": "Redistribution and modification are permitted by the upstream BSD-2-Clause license."
+      },
       "signature": null,
-      "redistribution": {"allowed": true, "reason": "Redistribution and modification are permitted by the upstream BSD-2-Clause license."}
+      "url": "https://github.com/beltoforion/muparser/archive/refs/tags/v2.4.0.tar.gz",
+      "version": "2.4.0"
     }
   ]
 }
